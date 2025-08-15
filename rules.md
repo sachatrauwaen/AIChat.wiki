@@ -17,3 +17,5 @@ send email always with a html body witch is required
 Make seo reports based on html of the url the page in a table.
 
 ```
+
+Custom Tools can also include rules
