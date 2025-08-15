@@ -1,1 +1,2 @@
-Welcome to the AIChat wiki!
+# Table of content
+[Example prompts](https://github.com/sachatrauwaen/AIChat/wiki/Prompts)
