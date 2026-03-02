@@ -1,5 +1,5 @@
 ## SEO
-* make a seo report of home page based on the html of the page
+* make a seo report of home page 
 * check page titles and descriptions for seo
 
 # page and modules management
