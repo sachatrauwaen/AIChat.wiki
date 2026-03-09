@@ -10,12 +10,7 @@ Example of global rules
 ```
 Always respond in english.
 use bootstrap 4 for the generated html
-Modulename for html module is DNN_HTML
-send email always with a html body witch is required
-
-#SEO
-Make seo reports based on html of the url the page in a table.
+use /portal.css to store css classes
 
 ```
 
-Custom Tools can also include rules
